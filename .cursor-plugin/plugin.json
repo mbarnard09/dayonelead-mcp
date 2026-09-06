@@ -17,7 +17,7 @@
     "email-outreach",
     "mcp"
   ],
-  "logo": "assets/logo.png",
+  "logo": "assets/logo-plate.png",
   "skills": "skills/",
   "mcpServers": "mcp.json"
 }

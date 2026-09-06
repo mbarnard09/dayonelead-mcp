@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.30",
+  "version": "1.0.0",
+  "id": "${{TEAMS_APP_ID}}",
+  "developer": {
+    "name": "Barn Dog Ventures LLC",
+    "websiteUrl": "https://dayonelead.com",
+    "privacyUrl": "https://dayonelead.com/privacy",
+    "termsOfUseUrl": "https://dayonelead.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "DayOneLead${{APP_NAME_SUFFIX}}",
+    "full": "DayOneLead Sales Prospecting"
+  },
+  "description": {
+    "short": "Find new businesses and run approval-gated sales outreach.",
+    "full": "Find newly registered businesses, qualify prospects, manage CRM activity, plan email campaigns, and triage replies using your DayOneLead account. Contact reveals are budgeted and consequential outreach actions require explicit approval."
+  },
+  "accentColor": "#0074FF",
+  "supportsChannelFeatures": "tier1",
+  "composeExtensions": [],
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "declarativeAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "dayonelead.com"
+  ]
+}

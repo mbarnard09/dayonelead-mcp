@@ -32,6 +32,10 @@ Install the DayOneLead plugin from Cursor Marketplace after approval, or add the
 
 [Connect DayOneLead to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=DayOneLead&connectorUrl=https%3A%2F%2Fdayonelead.com%2Fmcp)
 
+### Microsoft 365 Copilot
+
+The Microsoft 365 Copilot declarative-agent package is in [`microsoft/`](microsoft/). It uses the same hosted MCP server and OAuth dynamic client registration; no shared API key is embedded in the package.
+
 ### Other MCP clients
 
 Use `https://dayonelead.com/mcp` as a remote Streamable HTTP server. Clients that support MCP OAuth discovery will open DayOneLead's browser sign-in and consent flow automatically.

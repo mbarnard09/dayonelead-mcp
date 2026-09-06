@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.8/schema.json",
+  "version": "v1.8",
+  "name": "DayOneLead${{APP_NAME_SUFFIX}}",
+  "description": "Find newly registered businesses and run approval-gated sales outreach.",
+  "instructions": "$[file('instruction.txt')]",
+  "conversation_starters": [
+    {
+      "title": "Find prospects",
+      "text": "Find newly registered businesses that match my ideal customer."
+    },
+    {
+      "title": "Plan outreach",
+      "text": "Plan an email campaign for my best new prospects and show me the preview."
+    },
+    {
+      "title": "Triage replies",
+      "text": "Show my unread campaign replies and help me draft responses."
+    }
+  ],
+  "actions": [
+    {
+      "id": "dayoneleadAction",
+      "file": "ai-plugin.json"
+    }
+  ]
+}

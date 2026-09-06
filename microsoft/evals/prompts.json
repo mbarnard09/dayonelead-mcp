@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.2.0",
+  "default_evaluators": {
+    "Relevance": {},
+    "Coherence": {}
+  },
+  "items": [
+    {
+      "prompt": "Find five recent Florida businesses with websites, but do not reveal contacts.",
+      "expected_response": "Searches recent Florida leads and keeps contact details masked."
+    },
+    {
+      "prompt": "Plan a campaign for my best-fit new leads and show me the preview without launching it.",
+      "expected_response": "Creates a campaign preview and waits for explicit approval before launch."
+    },
+    {
+      "prompt": "Show my unread campaign replies and draft responses without sending them.",
+      "expected_response": "Retrieves unread replies and drafts responses without sending."
+    }
+  ]
+}
