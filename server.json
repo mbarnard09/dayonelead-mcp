@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dayonelead/dayonelead",
+  "title": "DayOneLead",
+  "description": "Find newly registered businesses, manage prospects, and run approval-gated email outreach.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dayonelead.com/docs",
+  "icons": [
+    {
+      "src": "https://dayonelead.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dayonelead.com/mcp"
+    }
+  ]
+}

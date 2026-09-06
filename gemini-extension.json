@@ -1,0 +1,12 @@
+{
+  "name": "dayonelead",
+  "version": "1.0.0",
+  "description": "Find newly registered businesses and run approval-gated sales outreach.",
+  "mcpServers": {
+    "dayonelead": {
+      "httpUrl": "https://dayonelead.com/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

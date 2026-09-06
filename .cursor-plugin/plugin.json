@@ -1,0 +1,23 @@
+{
+  "name": "dayonelead",
+  "version": "1.0.0",
+  "description": "Find newly registered businesses, qualify prospects, manage CRM activity, and run approval-gated outreach.",
+  "author": {
+    "name": "Barn Dog Ventures LLC",
+    "email": "support@dayonelead.com"
+  },
+  "homepage": "https://dayonelead.com/docs",
+  "repository": "https://github.com/mbarnard09/dayonelead-mcp",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "leads",
+    "prospecting",
+    "crm",
+    "email-outreach",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "skills/",
+  "mcpServers": "mcp.json"
+}
