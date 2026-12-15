@@ -1,7 +1,7 @@
 {
   "name": "dayonelead",
-  "version": "1.0.0",
-  "description": "Find newly registered businesses and run approval-gated sales outreach.",
+  "version": "1.1.0",
+  "description": "Compare weekly business filings, research prospects by market and manage outreach with approval.",
   "mcpServers": {
     "dayonelead": {
       "httpUrl": "https://dayonelead.com/mcp",

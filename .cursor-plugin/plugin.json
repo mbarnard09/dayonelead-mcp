@@ -1,13 +1,13 @@
 {
   "name": "dayonelead",
   "displayName": "DayOneLead",
-  "version": "1.0.0",
-  "description": "Find newly registered businesses, qualify prospects, manage CRM activity, and run approval-gated outreach.",
+  "version": "1.1.0",
+  "description": "Compare weekly business filings, research prospects by market and manage outreach with approval.",
   "author": {
     "name": "Barn Dog Ventures LLC",
     "email": "support@dayonelead.com"
   },
-  "homepage": "https://dayonelead.com/docs",
+  "homepage": "https://dayonelead.com/ai-agents?utm_source=cursor&utm_medium=plugin&utm_campaign=weekly_filings#agent-kit",
   "repository": "https://github.com/mbarnard09/dayonelead-mcp",
   "license": "MIT",
   "keywords": [

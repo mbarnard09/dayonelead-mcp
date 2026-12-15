@@ -1,10 +1,29 @@
 # DayOneLead MCP
 
-Connect AI agents to DayOneLead to find newly registered businesses, qualify prospects, manage CRM activity, plan email campaigns, and triage replies.
+Compare weekly business registrations across Florida, New York, California, Colorado, Texas and Connecticut. Connect a DayOneLead account to find businesses by location, industry and filing date, then review the matches before starting outreach.
+
+[View the weekly report](https://dayonelead.com/spotlight/weekly?utm_source=github&utm_medium=referral&utm_campaign=weekly_filings#counts) · [Download 12 weeks of counts](https://dayonelead.com/spotlight/weekly/filings.json) · [Setup guides](https://dayonelead.com/ai-agents#how-it-works)
+
+## Try a research brief
+
+> Compare the latest two published weeks for Florida and Texas. Include filing dates, observed counts and the source for each figure.
+
+The public report works without an account. Assistants with web access can read the table or its JSON feed. Counts include multiple entity types and can change when records arrive. The new-business-brief skill focuses on research and keeps contact details masked. The connected server also offers account actions.
 
 The hosted MCP server uses Streamable HTTP and OAuth. Users sign in to their own DayOneLead account in the browser; no API key is stored in this repository.
 
 ## Install
+
+### Claude Code
+
+Run each command separately inside Claude Code.
+
+```text
+/plugin marketplace add mbarnard09/dayonelead-mcp
+/plugin install dayonelead@dayonelead-tools
+```
+
+Use `/mcp` to sign in when prompted. [Claude setup](https://dayonelead.com/ai-agents?utm_source=claude&utm_medium=plugin&utm_campaign=weekly_filings#agent-kit)
 
 ### Gemini CLI
 
@@ -12,11 +31,11 @@ The hosted MCP server uses Streamable HTTP and OAuth. Users sign in to their own
 gemini extensions install https://github.com/mbarnard09/dayonelead-mcp
 ```
 
-Restart Gemini CLI after installation, then run `/mcp auth dayonelead` if the browser authorization flow does not open automatically.
+Restart Gemini CLI after installation, then run `/mcp auth dayonelead` if the browser authorization flow does not open automatically. [Gemini CLI setup](https://dayonelead.com/ai-agents?utm_source=gemini&utm_medium=plugin&utm_campaign=weekly_filings#agent-kit)
 
 ### Cursor
 
-Install the DayOneLead plugin from Cursor Marketplace after approval, or add the server directly to `~/.cursor/mcp.json`:
+Follow the [Cursor setup guide](https://dayonelead.com/ai-agents?utm_source=cursor&utm_medium=plugin&utm_campaign=weekly_filings#agent-kit) or merge this server into `~/.cursor/mcp.json`. Preserve any existing servers.
 
 ```json
 {

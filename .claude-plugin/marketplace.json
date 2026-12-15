@@ -1,0 +1,12 @@
+{
+  "name": "dayonelead-tools",
+  "metadata": { "description": "Research weekly business filings and build a shortlist with DayOneLead." },
+  "owner": { "name": "Barn Dog Ventures LLC", "email": "support@dayonelead.com" },
+  "plugins": [
+    {
+      "name": "dayonelead",
+      "source": "./dayonelead",
+      "description": "Compare weekly business registrations and shortlist recent filings with DayOneLead."
+    }
+  ]
+}
