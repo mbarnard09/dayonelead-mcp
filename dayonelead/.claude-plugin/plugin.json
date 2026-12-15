@@ -1,6 +1,8 @@
 {
   "name": "dayonelead",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "license": "MIT",
+  "repository": "https://github.com/mbarnard09/dayonelead-mcp",
   "description": "Compare business registration trends and find recent prospects by territory, industry and filing date.",
   "author": { "name": "Barn Dog Ventures LLC", "email": "support@dayonelead.com" },
   "homepage": "https://dayonelead.com/ai-agents?utm_source=claude&utm_medium=plugin&utm_campaign=weekly_filings",
